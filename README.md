@@ -31,3 +31,23 @@ New features:
 Deployment:
 
 GitHub -> Jenkins -> Amazon EC2
+
+## Version 1.3.0
+
+New features:
+
+- Amazon ECR based CI/CD
+- Immutable image tags
+- Digest based image deployment
+- Order cancellation
+- Inventory restoration
+- Duplicate cancellation prevention
+- Backward compatible order status
+- Twenty-four automated application tests
+
+Deployment:
+
+GitHub -> Jenkins -> Docker Build
+-> Container Test -> Amazon ECR Push
+-> Amazon EC2 Pull -> Container Run
+-> Health Check
